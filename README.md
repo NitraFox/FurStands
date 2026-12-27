@@ -24,7 +24,7 @@ Le plan des stands d'une convention, sous Windows : dessiner la salle, placer le
 - Stands et repères (toilettes, buvette, entrée, sortie de secours, accueil, vestiaire, scène, murs, textes). Alertes en cas de chevauchement ou d'allée trop étroite.
 - Exposants repris de FurEvents ou ajoutés à la main, un ou plusieurs par stand.
 - Stands gratuits ou payants. FurStands note les règlements, il n'encaisse rien.
-- Export en SVG, PNG, PDF (A4 ou A3), PSD et PDN (Paint.NET), avec ou sans le nom des exposants. « Ouvrir dans… » envoie le fichier à un logiciel de dessin installé.
+- Export en SVG, PNG, PDF (A4 ou A3), PSD et PDN (Paint.NET), avec ou sans le nom des exposants. « Ouvrir dans » envoie le fichier à un logiciel de dessin installé.
 - Liste des stands en CSV, pour vous.
 - Événements repris de FurEvents, sans modifier ses données, ou créés dans FurStands seul.
 
